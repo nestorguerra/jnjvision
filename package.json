@@ -1,0 +1,32 @@
+{
+  "name": "oftalmo-app",
+  "version": "1.0.0",
+  "description": "Aplicación web profesional para oftalmólogos especializada en evaluación y manejo de cataratas",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -o",
+    "dev": "npx http-server . -p 8000 -o",
+    "deploy": "echo 'Push to GitHub to deploy via GitHub Pages'"
+  },
+  "keywords": [
+    "oftalmologia",
+    "catarata",
+    "medicina",
+    "calculadora-medica",
+    "biometria",
+    "lio",
+    "salud",
+    "healthcare",
+    "pwa"
+  ],
+  "author": "Néstor Guerra",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/oftalmo-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/oftalmo-app/issues"
+  },
+  "homepage": "https://tu-usuario.github.io/oftalmo-app/"
+}

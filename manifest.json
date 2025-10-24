@@ -1,0 +1,35 @@
+{
+  "name": "Oftalmo Pro - Guía de Catarata",
+  "short_name": "Oftalmo Pro",
+  "description": "Aplicación profesional para oftalmólogos especializada en evaluación y manejo de cataratas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0066CC",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["medical", "health", "productivity"],
+  "lang": "es",
+  "dir": "ltr",
+  "scope": "/",
+  "screenshots": [
+    {
+      "src": "assets/screenshot-1.png",
+      "sizes": "390x844",
+      "type": "image/png"
+    }
+  ]
+}
